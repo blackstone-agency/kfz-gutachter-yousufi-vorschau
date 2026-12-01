@@ -658,3 +658,80 @@ html[lang="en"] .nw { white-space: normal; }
   .acc-body p { padding-right: 0; }
   .call-tile .phone-xl { font-size: 40px; }
 }
+
+/* ==========================================================================
+   v3 · Feinschliff: runder, ruhiger, mehr Apple
+   ========================================================================== */
+:root { --r-lg: 32px; }
+.btn { font-weight: 500; }
+.btn--lg { min-height: 56px; padding: 15px 30px; }
+.hero .btns .btn { min-width: 220px; }
+.hero-sub { margin-top: 18px; display: flex; justify-content: center; gap: 10px; font-size: 15px; color: var(--d-text-3); }
+.hero-sub a { color: #f5f5f7; font-weight: 600; }
+.hero-sub a:hover { color: var(--d-link); }
+.hero .checks { margin-top: 22px; }
+.hero .checks li { background: rgba(255,255,255,.06); padding: 7px 14px 7px 10px; border-radius: 980px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.08); }
+.window { border-radius: 22px; }
+.tile, .step, .vstep, .rem, .ios, .ring-tile { border-radius: var(--r-lg); }
+.tile { box-shadow: 0 2px 6px rgba(0,0,0,.03), 0 12px 40px -12px rgba(0,0,0,.10); }
+.alt .tile { box-shadow: 0 1px 2px rgba(0,0,0,.03); }
+
+/* Lokale Navigation auf der Startseite: erscheint nach dem Hero */
+.lnav--home { position: fixed; left: 0; right: 0; top: var(--nav-h); transform: translateY(-110%); opacity: 0; transition: transform .45s var(--ease-out), opacity .3s; pointer-events: none; }
+.lnav--home.show { transform: none; opacity: 1; pointer-events: auto; }
+.lnav--home .btn svg { width: 13px; height: 13px; }
+.lnav .r a.act { color: var(--text); }
+@media (max-width: 860px) { .lnav--home .ttl { font-size: 17px; } }
+
+/* Text füllt sich beim Scrollen (Apple-Effekt) */
+.fill-text {
+  color: transparent !important;
+  background: linear-gradient(90deg, #f5f5f7 0 50%, #48484a 50% 100%);
+  background-size: 200% 100%; background-position: calc(100% - var(--p, 0) * 100%) 0;
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  display: inline; transition: background-position .08s linear;
+}
+.head .fill-text { display: inline; }
+.head p:has(> .fill-text) { margin-top: 20px; }
+@media (prefers-reduced-motion: reduce) { .fill-text { --p: 1 !important; } }
+
+/* Abschluss-Kontakt */
+.end-contact { margin: clamp(56px, 8vw, 96px) auto 0; max-width: 980px; display: grid; gap: 22px; align-items: center; text-align: left; background: #161617; border-radius: var(--r-lg); padding: clamp(26px, 4vw, 44px); }
+@media (min-width: 860px) { .end-contact { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 40px; } }
+.end-contact .phone-xl { margin-top: 8px; }
+.ec-note { margin-top: 14px; color: var(--d-text-2); font-size: 17px; max-width: 34ch; }
+.end-contact .rows { background: #1d1d1f; }
+.end-contact .rows svg { color: var(--d-link); }
+.end-contact .rows .k { color: var(--d-text-3); }
+
+/* Features: großzügiger */
+.feat { gap: 16px; }
+.feat > div { border-radius: 24px; padding: 26px 22px; transition: background-color .3s, transform .4s var(--ease-out); }
+.feat > div:hover { background: #1d1d1f; transform: translateY(-3px); }
+
+/* Ablauf + Weitere Gutachten auf dem Handy: wischbare Galerie */
+@media (max-width: 560px) {
+  .steps, .svc { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-inline: calc(var(--gut) * -1); padding: 4px var(--gut) 16px; scrollbar-width: none; }
+  .steps::-webkit-scrollbar, .svc::-webkit-scrollbar { display: none; }
+  .steps > li { flex: 0 0 82%; scroll-snap-align: center; min-width: 0; }
+  .svc > a { flex: 0 0 44%; scroll-snap-align: start; }
+  .swipe-hint { display: block !important; }
+}
+.swipe-hint { display: none; text-align: center; font-size: 13px; color: var(--text-3); margin-top: 6px; }
+
+/* Leistungen: Verlaufskachel ruhiger, Buttons einheitlich */
+.tile--grad { background: radial-gradient(130% 130% at 0% 0%, #2997ff 0%, #6e5cf6 50%, #b15cf5 80%, #ff6b95 120%); }
+.tile--grad .btn--line { box-shadow: inset 0 0 0 1px rgba(255,255,255,.55); background: transparent; }
+.tile--grad .btn--line:hover { background: rgba(255,255,255,.16); }
+
+/* Dark-Mode: Feinheiten */
+html[data-theme="dark"] .fill-text { background-image: linear-gradient(90deg, #f5f5f7 0 50%, #48484a 50% 100%); }
+html[data-theme="dark"] .step, html[data-theme="dark"] .vstep, html[data-theme="dark"] .rem { box-shadow: none; }
+@media (max-width: 640px) {
+  .feat { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .feat > div { display: grid; grid-template-columns: 38px minmax(0, 1fr); column-gap: 14px; padding: 18px; border-radius: 20px; }
+  .feat .ic { grid-row: span 2; }
+  .feat h3 { margin-top: 0; }
+  .feat p { margin-top: 2px; }
+}

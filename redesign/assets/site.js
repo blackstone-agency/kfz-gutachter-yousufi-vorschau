@@ -114,11 +114,14 @@ document.addEventListener('DOMContentLoaded', () => {
       stop(); const target = parseFloat(btn.dataset.costNum); const from = shown;
       stop = tween(from, target, 700, v => { shown = v; $('dmg-cost').textContent = fmt2.format(v) + ' €'; });
     };
-    dmgBtns.forEach(b => b.addEventListener('click', () => open(b)));
+    let auto = 0, idx = 0;
+    const stopAuto = () => { clearInterval(auto); auto = 0; };
+    dmgBtns.forEach(b => b.addEventListener('click', () => { stopAuto(); open(b); }));
+    const startAuto = () => { if (REDUCED || dmgBtns.length < 2) return; auto = setInterval(() => { idx = (idx + 1) % dmgBtns.length; open(dmgBtns[idx]); }, 4200); };
     // Erster Punkt öffnet sich automatisch, sobald die Akte sichtbar ist
     const fileEl = document.querySelector('.file');
     if (fileEl && 'IntersectionObserver' in window) {
-      const fio = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setTimeout(() => open(dmgBtns[0]), REDUCED ? 0 : 900); fio.disconnect(); } }, { threshold: 0.4 });
+      const fio = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setTimeout(() => { open(dmgBtns[0]); startAuto(); }, REDUCED ? 0 : 900); fio.disconnect(); } }, { threshold: 0.4 });
       fio.observe(fileEl);
     } else open(dmgBtns[0]);
   }
@@ -138,6 +141,36 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
     window.addEventListener('resize', upd);
   }
+
+  /* ---- v3: Lokale Navigation (Startseite) ---- */
+  const hl = document.querySelector('.lnav--home');
+  const heroEl = document.querySelector('.hero');
+  if (hl && heroEl && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => hl.classList.toggle('show', !e.isIntersecting && e.boundingClientRect.top < 0), { threshold: 0 }).observe(heroEl);
+    const links = [...hl.querySelectorAll('.r a[href^="#"]')];
+    const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const sio = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) links.forEach(a => a.classList.toggle('act', a.getAttribute('href') === '#' + e.target.id));
+    }), { rootMargin: '-45% 0px -50% 0px' });
+    secs.forEach(x => sio.observe(x));
+  }
+
+  /* ---- v3: Text füllt sich beim Scrollen ---- */
+  const fills = document.querySelectorAll('.fill-text');
+  if (fills.length && !REDUCED) {
+    let tk = false;
+    const upd = () => {
+      const vh = window.innerHeight;
+      fills.forEach(el => {
+        const r = el.getBoundingClientRect();
+        const p = Math.min(Math.max((vh * 0.85 - r.top) / (r.height + vh * 0.3), 0), 1);
+        el.style.setProperty('--p', p.toFixed(3));
+      });
+      tk = false;
+    };
+    upd();
+    window.addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(upd); } }, { passive: true });
+  } else fills.forEach(el => el.style.setProperty('--p', 1));
 
   /* ---- Anspruchs-Check ---- */
   const calcTotal = document.getElementById('calc-total');
