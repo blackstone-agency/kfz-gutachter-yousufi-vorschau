@@ -43,6 +43,15 @@ document.addEventListener('DOMContentLoaded', () => {
     store.set('yousufi-theme', next);
   }));
 
+
+  /* ---- v4: Header über dem Hero transparent ---- */
+  const heroTop = document.querySelector('.hero');
+  if (heroTop) {
+    const top = () => html.classList.toggle('on-hero', window.scrollY < 40 && !document.body.classList.contains('menu-open'));
+    top(); window.addEventListener('scroll', top, { passive: true });
+    document.querySelector('.burger')?.addEventListener('click', () => setTimeout(top, 0));
+  }
+
   /* ---- Header: beim Scrollen kompakter ---- */
   const onScroll = () => document.body.classList.toggle('scrolled', window.scrollY > 40);
   onScroll(); window.addEventListener('scroll', onScroll, { passive: true });

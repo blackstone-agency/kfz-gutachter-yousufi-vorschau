@@ -735,3 +735,52 @@ html[data-theme="dark"] .step, html[data-theme="dark"] .vstep, html[data-theme="
   .feat h3 { margin-top: 0; }
   .feat p { margin-top: 2px; }
 }
+
+/* ==========================================================================
+   v4 · Schwebender Glas-Header (sanfter, weniger Kontrast)
+   ========================================================================== */
+:root { --nav-h: 56px; --nav-top: 12px; }
+html { scroll-padding-top: 96px; }
+.gnav {
+  position: fixed; top: var(--nav-top); left: 50%; transform: translateX(-50%);
+  width: min(1000px, calc(100% - 24px)); height: var(--nav-h);
+  border-radius: 980px; color: #f5f5f7;
+  background: rgba(40, 40, 44, .52);
+  backdrop-filter: saturate(180%) blur(24px); -webkit-backdrop-filter: saturate(180%) blur(24px);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.12), 0 8px 32px -8px rgba(0,0,0,.28);
+  transition: background-color .5s var(--ease), box-shadow .5s var(--ease), width .5s var(--ease-out), top .5s var(--ease-out);
+}
+.gnav .in { padding-inline: 10px 8px 0; padding-left: 18px; padding-right: 8px; max-width: none; }
+.gnav nav a { font-size: 13px; line-height: var(--nav-h); padding: 0 12px; color: rgba(245,245,247,.78); }
+.gnav nav a[aria-current="page"] { color: #fff; }
+.gnav nav a[aria-current="page"]::after { content: ""; display: block; height: 3px; width: 3px; border-radius: 50%; background: #fff; margin: -16px auto 0; }
+.gnav .btn { min-height: 38px; padding: 8px 18px; font-size: 13px; }
+.nbtn { width: 38px; height: 38px; }
+/* Ganz oben über dem dunklen Hero: unsichtbar, verschmilzt mit der Bühne */
+html.on-hero .gnav { background: rgba(0,0,0,0); box-shadow: inset 0 0 0 1px rgba(255,255,255,0); width: min(1080px, calc(100% - 24px)); backdrop-filter: none; -webkit-backdrop-filter: none; }
+/* Auf Unterseiten oben: helleres, weiches Glas */
+.hero { padding-top: calc(clamp(52px, 6.5vw, 84px) + var(--nav-h) + var(--nav-top)); }
+.p-hero { padding-top: calc(clamp(64px, 9vw, 120px) + var(--nav-h)); }
+.legal-top { padding-top: calc(60px + var(--nav-h)); }
+.lnav:not(.lnav--home) { display: none; }
+.lnav--home {
+  position: fixed; left: 50%; top: calc(var(--nav-top) + var(--nav-h) + 8px); right: auto;
+  width: min(1000px, calc(100% - 24px)); height: 46px; border-radius: 980px; border: 0;
+  transform: translate(-50%, -12px); background: rgba(251,251,253,.72);
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,.06), 0 8px 30px -10px rgba(0,0,0,.18);
+}
+.lnav--home.show { transform: translate(-50%, 0); }
+.lnav--home .in { padding-inline: 20px 6px; max-width: none; }
+.lnav--home .ttl { font-size: 15px; }
+.lnav--home .btn { min-height: 34px; padding: 6px 14px; }
+html[data-theme="dark"] .lnav--home { background: rgba(29,29,31,.72); box-shadow: inset 0 0 0 1px rgba(255,255,255,.1); }
+.m-menu { inset: 0; padding-top: calc(var(--nav-top) + var(--nav-h) + 28px); z-index: 99; }
+.gnav { z-index: 100; }
+.ring-tile { top: calc(var(--nav-h) + var(--nav-top) + 20px); }
+@media (max-width: 860px) {
+  .gnav .in { padding-left: 16px; padding-right: 6px; }
+  .lnav--home { display: none; }
+}
+.gnav { background: rgba(29, 29, 31, .74); }
+.gnav nav a { position: relative; }
+.gnav nav a[aria-current="page"]::after { position: absolute; left: 50%; bottom: 10px; margin: 0; transform: translateX(-50%); width: 4px; height: 4px; }
