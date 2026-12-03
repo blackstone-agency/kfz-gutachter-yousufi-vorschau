@@ -548,6 +548,156 @@ const I18N_DICT = {
   'Öffnungszeiten': 'Hours', 'Rund um die Uhr · 24/7 erreichbar': 'Around the clock · available 24/7',
 };
 
+
+/* ---- Ergänzungen zum Wörterbuch (Redesign 2026): vollständige englische Version ---- */
+Object.assign(I18N_DICT, {
+  'Jetzt anrufen ·': 'Call now ·',
+  'Unfall gehabt? Keine Schuld?': 'Been in an accident? Not your fault?',
+  'Schadenspunkt Frontschaden — Details anzeigen': 'Damage point front damage — show details',
+  'für Sie — bei Haftpflichtschaden': 'for you — for third-party liability claims',
+  'Ihr unabhängiger Kfz-Sachverständiger.': 'Your independent vehicle appraiser.',
+  'Wischen für alle Schritte': 'Swipe to see all steps',
+  'Reparatur + Wertminderung + Nutzungsausfall': 'Repair + diminished value + loss of use',
+  'Ihr Unfallgutachten —': 'Your accident report —',
+  'vollständig und unabhängig.': 'complete and independent.',
+  'Einfach. Transparent.': 'Simple. Transparent.',
+  'Ohne Stress.': 'Stress-free.',
+  'Kompetenz, der Sie': 'Expertise you can',
+  'vertrauen': 'trust.',
+  'können.': '\u200B',
+  '„Sie sollen bekommen, was Ihnen': '“You should get what you are',
+  'zusteht': 'entitled to',
+  '— nicht weniger.“': '— nothing less.”',
+  'Nach einem Unfall stehen Sie oft allein da — die Versicherung schickt ihren eigenen Gutachter, der Schaden wird schnell klein gerechnet. Genau hier setzen wir an.': 'After an accident you are often on your own — the insurer sends its own appraiser, and the damage is quickly played down. That is exactly where we come in.',
+  'Als unabhängiges Sachverständigenbüro ermitteln wir den tatsächlichen Schaden an Ihrem Fahrzeug — vollständig, transparent und nachvollziehbar. Ob Reparaturkosten, Wertminderung oder Wiederbeschaffungswert: Sie erhalten ein Gutachten, das vor der Versicherung und vor Gericht Bestand hat.': 'As an independent appraisal office, we determine the actual damage to your vehicle — completely, transparently and traceably. Whether repair costs, diminished value or replacement value: you receive a report that holds up with the insurer and in court.',
+  'Unser Anspruch ist einfach: Fairness und Klarheit.': 'Our standard is simple: fairness and clarity.',
+  'Sprechen wir über': 'Let’s talk about',
+  'Ihren Fall.': 'your case.',
+
+  /* Impressum */
+  'Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)': 'Information pursuant to Section 5 of the German Digital Services Act (DDG)',
+  'Diensteanbieter': 'Service provider',
+  'Inhaber: Amir Yousufi': 'Owner: Amir Yousufi',
+  'Rechtsform: Einzelunternehmen': 'Legal form: sole proprietorship',
+  'Deutschland': 'Germany',
+  'Telefon / WhatsApp:': 'Phone / WhatsApp:',
+  'E-Mail:': 'Email:',
+  'Telefon:': 'Phone:',
+  'Umsatzsteuer': 'VAT',
+  'Gemäß § 19 Abs. 1 Umsatzsteuergesetz (UStG) wird als Kleinunternehmer keine Umsatzsteuer berechnet und daher in Rechnungen nicht gesondert ausgewiesen.': 'As a small business pursuant to Section 19 (1) of the German VAT Act (UStG), no VAT is charged and it is therefore not shown separately on invoices.',
+  'Wirtschafts-Identifikationsnummer': 'Business identification number',
+  'Wirtschafts-Identifikationsnummer gemäß § 139c Abgabenordnung (AO):': 'Business identification number pursuant to Section 139c of the German Fiscal Code (AO):',
+  'Berufsbezeichnung und Tätigkeit': 'Professional title and activity',
+  'Tätigkeit: Kfz-Sachverständiger (Erstellung von Unfall-, Schadens- und Wertgutachten an Kraftfahrzeugen).': 'Activity: vehicle appraiser (preparation of accident, damage and valuation reports on motor vehicles).',
+  'Herr Amir Yousufi ist als': 'Mr Amir Yousufi works as a',
+  'freier und unabhängiger Kfz-Sachverständiger': 'freelance and independent vehicle appraiser',
+  'tätig. Eine öffentliche Bestellung und Vereidigung im Sinne des § 36 Gewerbeordnung (GewO) besteht nicht. Die Berufsbezeichnung „Kfz-Sachverständiger" bzw. „Kfz-Gutachter" ist in der Bundesrepublik Deutschland nicht gesetzlich geschützt; die Tätigkeit unterliegt keiner berufsständischen Kammer und keiner besonderen berufsrechtlichen Aufsicht.': '. He is not publicly appointed and sworn within the meaning of Section 36 of the German Trade Regulation Act (GewO). The professional title “Kfz-Sachverständiger” or “Kfz-Gutachter” (vehicle appraiser) is not legally protected in the Federal Republic of Germany; the activity is not subject to any professional chamber or special professional supervision.',
+  'Redaktionell verantwortlich (§ 18 Abs. 2 Medienstaatsvertrag – MStV)': 'Responsible for content (Section 18 (2) of the German Interstate Media Treaty – MStV)',
+  'Anschrift wie unter „Diensteanbieter"': 'Address as stated under “Service provider”',
+  'Verbraucherstreitbeilegung': 'Consumer dispute resolution',
+  'Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle im Sinne des Verbraucherstreitbeilegungsgesetzes (VSBG) teilzunehmen.': 'We are neither willing nor obliged to participate in dispute resolution proceedings before a consumer arbitration board within the meaning of the German Consumer Dispute Resolution Act (VSBG).',
+  'Hinweis: Die Plattform der Europäischen Kommission zur Online-Streitbeilegung (OS-Plattform) wurde zum 20. Juli 2025 endgültig eingestellt. Ein Link darauf entfällt daher.': 'Note: The European Commission’s online dispute resolution platform (ODR platform) was permanently discontinued on 20 July 2025. A link to it is therefore no longer provided.',
+  'Haftung für Inhalte': 'Liability for content',
+  'Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.': 'As a service provider, we are responsible for our own content on these pages under general law pursuant to Section 7 (1) DDG. However, under Sections 8 to 10 DDG we are not obliged to monitor transmitted or stored third-party information or to investigate circumstances indicating illegal activity. Obligations to remove or block the use of information under general law remain unaffected. Liability in this respect is only possible from the time we become aware of a specific infringement. Upon becoming aware of such infringements, we will remove this content immediately.',
+  'Haftung für Links': 'Liability for links',
+  'Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft; rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.': 'Our website contains links to external third-party websites whose content we have no influence over. We therefore cannot accept any liability for this external content. The respective provider or operator of the linked pages is always responsible for their content. The linked pages were checked for possible legal violations at the time of linking; no illegal content was recognisable at that time. Permanent monitoring of the content of linked pages is not reasonable without concrete evidence of an infringement. Upon becoming aware of infringements, we will remove such links immediately.',
+  'Urheberrecht': 'Copyright',
+  'Die durch den Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechts bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet. Soweit die Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte Dritter beachtet und als solche gekennzeichnet. Sollten Sie dennoch auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte umgehend entfernen.': 'The content and works created by the site operator on these pages are subject to German copyright law. Reproduction, editing, distribution and any kind of exploitation beyond the limits of copyright require the written consent of the respective author or creator. Downloads and copies of this site are permitted for private, non-commercial use only. Insofar as the content on this site was not created by the operator, the copyrights of third parties are respected and marked as such. Should you nevertheless become aware of a copyright infringement, please let us know. Upon becoming aware of infringements, we will remove such content immediately.',
+  'Stand:': 'Last updated:',
+  'Juli 2026': 'July 2026',
+  '. Es gilt jeweils die aktuelle, auf dieser Seite veröffentlichte Fassung.': '. The current version published on this page applies.',
+  '. Es gilt jeweils die auf dieser Seite veröffentlichte Fassung.': '. The version published on this page applies.',
+
+  /* Datenschutz */
+  'Informationen zur Verarbeitung personenbezogener Daten nach Art. 13 und 14 der Datenschutz-Grundverordnung (DSGVO)': 'Information on the processing of personal data pursuant to Articles 13 and 14 of the General Data Protection Regulation (GDPR)',
+  'Der Schutz Ihrer personenbezogenen Daten ist uns wichtig. Diese Erklärung informiert Sie darüber, welche Daten beim Besuch dieser Website erhoben werden, zu welchem Zweck und auf welcher Rechtsgrundlage das geschieht und welche Rechte Ihnen zustehen. Diese Website ist bewusst datensparsam gestaltet: Es werden': 'The protection of your personal data is important to us. This policy informs you which data is collected when you visit this website, for what purpose and on what legal basis, and which rights you have. This website is deliberately designed to collect as little data as possible:',
+  'keine Analyse-, Tracking- oder Werbe-Cookies': 'no analytics, tracking or advertising cookies',
+  'eingesetzt, und es werden': 'are used, and',
+  'keine Schriften oder Skripte von externen Servern': 'no fonts or scripts from external servers',
+  'nachgeladen.': 'are loaded.',
+  '1. Verantwortlicher': '1. Controller',
+  'Verantwortlicher im Sinne der DSGVO ist:': 'The controller within the meaning of the GDPR is:',
+  'Ein Datenschutzbeauftragter ist gesetzlich nicht bestellt, da die Voraussetzungen des Art. 37 DSGVO bzw. § 38 BDSG nicht vorliegen.': 'No data protection officer has been appointed, as the requirements of Art. 37 GDPR and Section 38 of the German Federal Data Protection Act (BDSG) are not met.',
+  '2. Ihre Rechte als betroffene Person': '2. Your rights as a data subject',
+  'Ihnen stehen gegenüber dem Verantwortlichen hinsichtlich Ihrer personenbezogenen Daten folgende Rechte zu:': 'You have the following rights vis-à-vis the controller with regard to your personal data:',
+  'Auskunft': 'Access',
+  '(Art. 15 DSGVO) — ob und welche Daten wir über Sie verarbeiten;': '(Art. 15 GDPR) — whether and which data we process about you;',
+  'Berichtigung': 'Rectification',
+  '(Art. 16 DSGVO) — unrichtige oder unvollständige Daten;': '(Art. 16 GDPR) — of inaccurate or incomplete data;',
+  'Löschung': 'Erasure',
+  '(Art. 17 DSGVO), soweit keine gesetzlichen Aufbewahrungspflichten entgegenstehen;': '(Art. 17 GDPR), unless statutory retention obligations prevent this;',
+  'Einschränkung der Verarbeitung': 'Restriction of processing',
+  '(Art. 18 DSGVO);': '(Art. 18 GDPR);',
+  'Datenübertragbarkeit': 'Data portability',
+  '(Art. 20 DSGVO);': '(Art. 20 GDPR);',
+  'Widerspruch': 'Objection',
+  'gegen die Verarbeitung (Art. 21 DSGVO, siehe gesonderter Hinweis unten);': 'to processing (Art. 21 GDPR, see separate notice below);',
+  'Widerruf': 'Withdrawal',
+  'einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO).': 'of consent given, with effect for the future (Art. 7 (3) GDPR).',
+  'Zur Ausübung Ihrer Rechte genügt eine formlose Nachricht an die oben genannten Kontaktdaten.': 'To exercise your rights, an informal message to the contact details above is sufficient.',
+  '3. Widerspruchsrecht': '3. Right to object',
+  'Soweit wir Daten auf Grundlage berechtigter Interessen (Art. 6 Abs. 1 lit. f DSGVO) verarbeiten, haben Sie das Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit Widerspruch gegen diese Verarbeitung einzulegen. Wir verarbeiten die betroffenen Daten dann nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe nachweisen, die Ihre Interessen, Rechte und Freiheiten überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.': 'Where we process data on the basis of legitimate interests (Art. 6 (1)(f) GDPR), you have the right to object to this processing at any time on grounds relating to your particular situation. We will then no longer process the data concerned unless we can demonstrate compelling legitimate grounds that override your interests, rights and freedoms, or the processing serves the establishment, exercise or defence of legal claims.',
+  '4. Beschwerderecht bei der Aufsichtsbehörde': '4. Right to lodge a complaint with a supervisory authority',
+  'Unbeschadet anderweitiger Rechtsbehelfe haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO) — insbesondere in dem Mitgliedstaat Ihres Aufenthaltsorts, Ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes. Für uns als in Schleswig-Holstein ansässiges Unternehmen ist dies das Unabhängige Landeszentrum für Datenschutz Schleswig-Holstein (ULD), Holstenstraße 98, 24103 Kiel (': 'Without prejudice to any other remedy, you have the right to lodge a complaint with a data protection supervisory authority (Art. 77 GDPR) — in particular in the member state of your habitual residence, place of work or place of the alleged infringement. As a business based in Schleswig-Holstein, the authority responsible for us is the Independent Centre for Privacy Protection Schleswig-Holstein (ULD), Holstenstraße 98, 24103 Kiel, Germany (',
+  '5. Rechtsgrundlagen der Verarbeitung': '5. Legal bases for processing',
+  'Wir verarbeiten personenbezogene Daten auf Grundlage von Art. 6 Abs. 1 DSGVO: lit. a (Einwilligung), lit. b (Anbahnung/Erfüllung eines Vertrags bzw. vorvertragliche Maßnahmen auf Ihre Anfrage) sowie lit. f (Wahrung berechtigter Interessen, z. B. sicherer und stabiler Betrieb der Website).': 'We process personal data on the basis of Art. 6 (1) GDPR: point (a) (consent), point (b) (initiation/performance of a contract or pre-contractual measures at your request) and point (f) (legitimate interests, e.g. secure and stable operation of the website).',
+  '6. Hosting': '6. Hosting',
+  'Diese Website wird bei einem externen Dienstleister gehostet:': 'This website is hosted by an external service provider:',
+  'IONOS SE, Elgendorfer Straße 57, 56410 Montabaur, Deutschland.': 'IONOS SE, Elgendorfer Straße 57, 56410 Montabaur, Germany.',
+  'Der Anbieter verarbeitet in unserem Auftrag die über die Website anfallenden Daten (insbesondere Zugriffsdaten, siehe Ziffer 7) auf Servern innerhalb der Europäischen Union. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und effizienten Bereitstellung). Mit dem Anbieter besteht ein Vertrag über Auftragsverarbeitung gemäß Art. 28 DSGVO, der die vertragskonforme Verarbeitung sicherstellt.': 'On our behalf, the provider processes the data generated via the website (in particular access data, see section 7) on servers within the European Union. The legal basis is Art. 6 (1)(f) GDPR (legitimate interest in secure and efficient provision). A data processing agreement pursuant to Art. 28 GDPR has been concluded with the provider, ensuring processing in compliance with the contract.',
+  '7. Server-Logfiles': '7. Server log files',
+  'Bei jedem Aufruf dieser Website erhebt der Hosting-Anbieter automatisch Informationen, die Ihr Browser übermittelt, und speichert sie in sogenannten Server-Logfiles. Dies sind insbesondere:': 'Each time this website is accessed, the hosting provider automatically collects information transmitted by your browser and stores it in so-called server log files. This includes in particular:',
+  'anonymisierte bzw. gekürzte IP-Adresse des zugreifenden Geräts,': 'the anonymised or shortened IP address of the accessing device,',
+  'Datum und Uhrzeit des Zugriffs,': 'date and time of access,',
+  'Name und URL der abgerufenen Datei,': 'name and URL of the file accessed,',
+  'übertragene Datenmenge und Meldung über den erfolgreichen Abruf,': 'amount of data transferred and notification of successful retrieval,',
+  'verwendeter Browsertyp und -version sowie Betriebssystem,': 'browser type and version used, and operating system,',
+  'die zuvor besuchte Seite (Referrer-URL).': 'the previously visited page (referrer URL).',
+  'Die Verarbeitung erfolgt zur Gewährleistung eines störungsfreien Verbindungsaufbaus, einer komfortablen Nutzung, zur Auswertung der Systemsicherheit und -stabilität sowie zu administrativen Zwecken. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Eine Zusammenführung dieser Daten mit anderen Datenquellen oder eine Nutzung zur Identifizierung Ihrer Person findet nicht statt. Die Logfiles werden nach Ablauf der beim Anbieter üblichen Speicherfrist gelöscht.': 'This processing serves to ensure a smooth connection, convenient use, the evaluation of system security and stability, and administrative purposes. The legal basis is Art. 6 (1)(f) GDPR. This data is not merged with other data sources or used to identify you. The log files are deleted after the provider’s usual retention period.',
+  '8. SSL-/TLS-Verschlüsselung': '8. SSL/TLS encryption',
+  'Diese Website nutzt aus Sicherheitsgründen eine TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie am „https://" in der Adresszeile und am Schloss-Symbol Ihres Browsers. Dadurch können die Daten, die Sie an uns übermitteln, nicht von Dritten mitgelesen werden.': 'For security reasons, this website uses TLS encryption. You can recognise an encrypted connection by “https://” in the address bar and the padlock symbol in your browser. This prevents third parties from reading the data you transmit to us.',
+  '9. Kontaktaufnahme per Telefon oder E-Mail': '9. Contact by phone or email',
+  'Wenn Sie uns telefonisch oder per E-Mail kontaktieren, werden Ihre Angaben (z. B. Name, Telefonnummer, E-Mail-Adresse und der Inhalt Ihrer Anfrage) zum Zweck der Bearbeitung Ihres Anliegens und für den Fall von Anschlussfragen verarbeitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen / Vertragsanbahnung) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung). Die Daten werden gelöscht, sobald sie für die Zweckerreichung nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungsfristen entgegenstehen.': 'If you contact us by phone or email, your details (e.g. name, phone number, email address and the content of your enquiry) are processed in order to handle your request and in case of follow-up questions. The legal basis is Art. 6 (1)(b) GDPR (pre-contractual measures / initiation of a contract) or Art. 6 (1)(f) GDPR (legitimate interest in responding). The data is deleted as soon as it is no longer required for the purpose and no statutory retention periods apply.',
+  '10. Kontaktformular mit Weiterleitung an WhatsApp': '10. Contact form with forwarding to WhatsApp',
+  'Das Kontaktformular auf dieser Website speichert Ihre Eingaben nicht auf unserem Server. Stattdessen werden die von Ihnen eingegebenen Angaben beim Absenden zu einer vorausgefüllten Nachricht zusammengestellt und Ihr Gerät öffnet den Messenger-Dienst': 'The contact form on this website does not store your input on our server. Instead, when you submit it, the details you entered are compiled into a pre-filled message and your device opens the messaging service',
+  ', über den Sie die Nachricht selbst und aktiv an uns versenden. Die Übermittlung erfolgt also erst durch Ihr bewusstes Absenden in WhatsApp. Rechtsgrundlage für diese von Ihnen veranlasste Kontaktaufnahme ist Art. 6 Abs. 1 lit. a und lit. b DSGVO. Bitte beachten Sie die Hinweise zu WhatsApp in Ziffer 11. Sie können uns selbstverständlich auch ohne WhatsApp — telefonisch oder per E-Mail — erreichen.': ', through which you actively send the message to us yourself. The data is therefore only transmitted when you deliberately send it in WhatsApp. The legal basis for this contact initiated by you is Art. 6 (1)(a) and (b) GDPR. Please note the information on WhatsApp in section 11. You can of course also reach us without WhatsApp — by phone or email.',
+  '11. WhatsApp': '11. WhatsApp',
+  'Wir bieten die Kontaktaufnahme über den Messenger-Dienst WhatsApp an (Verlinkungen sowie die in Ziffer 10 beschriebene Formular-Funktion). Anbieter ist die WhatsApp Ireland Limited, 4 Grand Canal Square, Grand Canal Harbour, Dublin 2, Irland, ein Unternehmen der Meta-Unternehmensgruppe. Wenn Sie uns über WhatsApp kontaktieren, werden die von Ihnen übermittelten Daten (insbesondere Ihre Mobilfunknummer und der Nachrichteninhalt) durch WhatsApp verarbeitet. Dabei kann es zu einer Übermittlung von Daten in Drittländer, insbesondere in die USA, kommen. Für die USA besteht ein Angemessenheitsbeschluss der EU-Kommission (EU-US Data Privacy Framework). Auf Art und Umfang der Datenverarbeitung durch WhatsApp haben wir keinen Einfluss. Nähere Informationen finden Sie in der Datenschutzerklärung von WhatsApp:': 'We offer contact via the messaging service WhatsApp (links and the form function described in section 10). The provider is WhatsApp Ireland Limited, 4 Grand Canal Square, Grand Canal Harbour, Dublin 2, Ireland, a company of the Meta group. If you contact us via WhatsApp, the data you transmit (in particular your mobile number and the content of the message) is processed by WhatsApp. This may involve a transfer of data to third countries, in particular the USA. For the USA, an adequacy decision of the EU Commission exists (EU-US Data Privacy Framework). We have no influence on the type and scope of data processing by WhatsApp. Further information can be found in WhatsApp’s privacy policy:',
+  '. Die Nutzung von WhatsApp erfolgt freiwillig und auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die Sie durch die aktive Kontaktaufnahme erteilen.': '. Using WhatsApp is voluntary and based on your consent (Art. 6 (1)(a) GDPR), which you give by actively contacting us.',
+  '12. Lokal gespeicherte Einstellungen (statt Cookies)': '12. Locally stored settings (instead of cookies)',
+  'Diese Website speichert einige Einstellungen ausschließlich lokal in Ihrem Browser (im sogenannten „Local Storage") — es werden dafür keine Cookies gesetzt und keine Daten an uns oder Dritte übertragen. Gespeichert werden:': 'This website stores some settings exclusively locally in your browser (in the so-called “local storage”) — no cookies are set for this and no data is transferred to us or third parties. The following is stored:',
+  'Ihre Auswahl von hellem oder dunklem Design,': 'your choice of light or dark design,',
+  'Ihre Sprachwahl (Deutsch/Englisch),': 'your language choice (German/English),',
+  'Ihre Auswahl beim Hinweis zu lokalen Einstellungen (damit dieser nicht erneut erscheint).': 'your choice in the notice on local settings (so that it does not appear again).',
+  'Diese Speicherung ist technisch erforderlich, damit die von Ihnen gewählten Einstellungen erhalten bleiben; sie ist nach § 25 Abs. 2 Nr. 2 des Gesetzes über den Datenschutz und den Schutz der Privatsphäre in der Telekommunikation und bei digitalen Diensten (TDDDG) einwilligungsfrei zulässig. Sie können diese lokal gespeicherten Daten jederzeit über die Einstellungen bzw. den Verlauf Ihres Browsers löschen.': 'This storage is technically necessary so that the settings you have chosen are retained; it is permitted without consent under Section 25 (2) No. 2 of the German Telecommunications and Digital Services Data Protection Act (TDDDG). You can delete this locally stored data at any time via your browser’s settings or history.',
+  '13. Keine Tracking- und Werbe-Cookies': '13. No tracking or advertising cookies',
+  'Diese Website verwendet keine Cookies oder vergleichbaren Technologien zu Analyse-, Reichweiten- oder Werbezwecken. Es kommen insbesondere keine Dienste wie Google Analytics, Meta-Pixel oder ähnliche Tracking-Werkzeuge zum Einsatz. Es findet keine Erstellung von Nutzungsprofilen statt.': 'This website does not use cookies or comparable technologies for analytics, reach measurement or advertising purposes. In particular, no services such as Google Analytics, Meta Pixel or similar tracking tools are used. No usage profiles are created.',
+  '14. Schriftarten und Skripte': '14. Fonts and scripts',
+  'Alle auf dieser Website verwendeten Schriftarten sowie das Stylesheet und die Skripte sind lokal auf dem Server dieser Website gespeichert und werden von dort ausgeliefert. Es werden': 'All fonts used on this website, as well as the stylesheet and scripts, are stored locally on this website’s server and delivered from there.',
+  'keine externen Dienste': 'No external services',
+  'wie Google Fonts, Font-CDNs oder Skript-CDNs eingebunden. Beim Laden der Schriften und Skripte wird Ihre IP-Adresse daher nicht an Dritte übermittelt.': 'such as Google Fonts, font CDNs or script CDNs are integrated. Your IP address is therefore not transmitted to third parties when fonts and scripts are loaded.',
+  '15. Speicherdauer': '15. Storage period',
+  'Wir verarbeiten personenbezogene Daten nur so lange, wie dies für die jeweiligen Zwecke erforderlich ist. Anfragen, die zu einem Vertrag führen, werden nach Maßgabe der handels- und steuerrechtlichen Aufbewahrungsfristen (in der Regel bis zu 10 Jahre) aufbewahrt. Anfragen ohne Vertragsschluss werden gelöscht, sobald feststeht, dass die Angelegenheit abgeschlossen ist und keine Aufbewahrungspflichten bestehen.': 'We process personal data only for as long as necessary for the respective purposes. Enquiries that lead to a contract are retained in accordance with commercial and tax retention periods (generally up to 10 years). Enquiries without a contract are deleted as soon as it is clear that the matter is closed and no retention obligations apply.',
+  '16. Aktualität und Änderung dieser Datenschutzerklärung': '16. Validity and changes to this privacy policy',
+  'Diese Datenschutzerklärung ist aktuell gültig. Durch die Weiterentwicklung der Website oder aufgrund geänderter gesetzlicher bzw. behördlicher Vorgaben kann es notwendig werden, sie anzupassen. Es gilt jeweils die auf dieser Seite veröffentlichte Fassung.': 'This privacy policy is currently valid. Further development of the website or changes in legal or regulatory requirements may make it necessary to amend it. The version published on this page applies.',
+
+  /* Bedienelemente (Screenreader, Alt-Texte) */
+  'KFZ-Gutachter Yousufi – Startseite': 'KFZ-Gutachter Yousufi – Home',
+  'Hauptnavigation': 'Main navigation',
+  'Helles oder dunkles Design umschalten': 'Switch between light and dark design',
+  'Sprache wechseln (Deutsch/Englisch)': 'Change language (German/English)',
+  'Menü öffnen': 'Open menu',
+  'Mobile Navigation': 'Mobile navigation',
+  'Seitenbereiche': 'Page sections',
+  'Schadenakte – Beispielwerte · Muster-Gutachten': 'Damage file – example values · sample report',
+  'Logo – Klick für den Crash': 'Logo – click for the crash',
+  'KFZ Gutachter – Kfz-Sachverständigenbüro Yousufi': 'KFZ Gutachter – Yousufi vehicle appraisal office',
+  'Rechtliches': 'Legal',
+  'Schnellkontakt': 'Quick contact',
+  'Per WhatsApp kontaktieren': 'Contact via WhatsApp',
+  'Cookie-Hinweis': 'Cookie notice'
+});
+
 const i18nNorm = (s) => s.replace(/­/g, '').replace(/‑/g, '-').replace(/ /g, ' ').trim().replace(/\s+/g, ' ');
 function T(s) {
   if (document.documentElement.lang !== 'en') return s;
@@ -567,14 +717,16 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
   const attrRegistry = [];
-  document.querySelectorAll('input[placeholder], textarea[placeholder]').forEach(el => {
-    const de = el.getAttribute('placeholder');
-    if (I18N_DICT[i18nNorm(de)]) attrRegistry.push({ el, de, en: I18N_DICT[i18nNorm(de)] });
+  [['placeholder', '[placeholder]'], ['aria-label', '[aria-label]'], ['alt', 'img[alt]']].forEach(([attr, sel]) => {
+    document.querySelectorAll(sel).forEach(el => {
+      const de = el.getAttribute(attr);
+      if (de && I18N_DICT[i18nNorm(de)]) attrRegistry.push({ el, attr, de, en: I18N_DICT[i18nNorm(de)] });
+    });
   });
   const setLang = (lang) => {
     document.documentElement.lang = lang;
     registry.forEach(r => { r.n.data = lang === 'en' ? r.en : r.de; });
-    attrRegistry.forEach(r => r.el.setAttribute('placeholder', lang === 'en' ? r.en : r.de));
+    attrRegistry.forEach(r => r.el.setAttribute(r.attr, lang === 'en' ? r.en : r.de));
     document.querySelectorAll('.lang-label').forEach(l => { l.textContent = lang === 'en' ? 'DE' : 'EN'; });
     try { localStorage.setItem('yousufi-lang', lang); } catch (e) { /* ok */ }
   };

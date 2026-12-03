@@ -784,3 +784,4 @@ html[data-theme="dark"] .lnav--home { background: rgba(29,29,31,.72); box-shadow
 .gnav { background: rgba(29, 29, 31, .74); }
 .gnav nav a { position: relative; }
 .gnav nav a[aria-current="page"]::after { position: absolute; left: 50%; bottom: 10px; margin: 0; transform: translateX(-50%); width: 4px; height: 4px; }
+.en-only { display: none; } html[lang="en"] .en-only { display: block; }
