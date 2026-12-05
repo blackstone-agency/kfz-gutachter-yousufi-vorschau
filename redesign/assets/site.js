@@ -181,6 +181,19 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(upd); } }, { passive: true });
   } else fills.forEach(el => el.style.setProperty('--p', 1));
 
+  /* ---- Hero: Wörter wechseln, Größe bleibt fix (alle Varianten liegen übereinander) ---- */
+  const rot = document.querySelector('.rot');
+  if (rot && !REDUCED) {
+    const items = [...rot.children]; let i = 0;
+    setInterval(() => {
+      if (document.hidden) return;
+      const cur = items[i]; i = (i + 1) % items.length; const nxt = items[i];
+      cur.classList.remove('is-on'); cur.classList.add('is-out');
+      nxt.classList.remove('is-out'); nxt.classList.add('is-on');
+      setTimeout(() => cur.classList.remove('is-out'), 700);
+    }, 2800);
+  }
+
   /* ---- Anspruchs-Check ---- */
   const calcTotal = document.getElementById('calc-total');
   if (calcTotal) {
@@ -701,6 +714,11 @@ Object.assign(I18N_DICT, {
 
 /* ---- Rechtlich angepasste Formulierungen (Dez. 2026) ---- */
 Object.assign(I18N_DICT, {
+  'Sichern Sie Ihre': 'Secure your',
+  'Ansprüche.': 'claims.',
+  'Wertminderung.': 'diminished value.',
+  'Entschädigung.': 'compensation.',
+  'Rechte.': 'rights.',
   'Kostenlos bei unverschuldetem Unfall*': 'Free after a not-at-fault accident*',
   'Jetzt direkt Kontakt aufnehmen und Ihr unabhängiges Unfallgutachten erstellen lassen — die Kosten trägt die gegnerische Versicherung.*': 'Get in touch now and have your independent accident report prepared — the opposing insurer covers the costs.*',
   'Die Gutachterkosten trägt die gegnerische Versicherung.*': 'The assessor’s fee is paid by the opposing insurer.*',

@@ -785,3 +785,11 @@ html[data-theme="dark"] .lnav--home { background: rgba(29,29,31,.72); box-shadow
 .gnav nav a { position: relative; }
 .gnav nav a[aria-current="page"]::after { position: absolute; left: 50%; bottom: 10px; margin: 0; transform: translateX(-50%); width: 4px; height: 4px; }
 .en-only { display: none; } html[lang="en"] .en-only { display: block; }
+
+/* ---------- Hero: wechselnde Wörter (Layout bleibt fix) ---------- */
+.rot-line { display: block; }
+.rot { display: inline-grid; vertical-align: top; text-align: center; justify-items: center; }
+.rot > span { grid-area: 1 / 1; opacity: 0; transform: translateY(.35em); filter: blur(6px); transition: opacity .6s var(--ease-out), transform .7s var(--ease-out), filter .6s var(--ease-out); }
+.rot > span.is-on { opacity: 1; transform: none; filter: none; }
+.rot > span.is-out { opacity: 0; transform: translateY(-.35em); filter: blur(6px); }
+@media (prefers-reduced-motion: reduce) { .rot > span { transition: none; } }
