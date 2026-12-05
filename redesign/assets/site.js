@@ -698,6 +698,23 @@ Object.assign(I18N_DICT, {
   'Cookie-Hinweis': 'Cookie notice'
 });
 
+
+/* ---- Rechtlich angepasste Formulierungen (Dez. 2026) ---- */
+Object.assign(I18N_DICT, {
+  'Kostenlos bei unverschuldetem Unfall*': 'Free after a not-at-fault accident*',
+  'Jetzt direkt Kontakt aufnehmen und Ihr unabhängiges Unfallgutachten erstellen lassen — die Kosten trägt die gegnerische Versicherung.*': 'Get in touch now and have your independent accident report prepared — the opposing insurer covers the costs.*',
+  'Die Gutachterkosten trägt die gegnerische Versicherung.*': 'The assessor’s fee is paid by the opposing insurer.*',
+  'Bei Mithaftung oder bei Bagatellschäden (bis ca. 750 €) kann die Kostenübernahme ganz oder teilweise entfallen.': 'In cases of shared liability or minor damage (up to approx. €750), cost coverage may be reduced or excluded.',
+  'Bei einem unverschuldeten Unfall (Haftpflichtschaden) trägt die gegnerische Versicherung die Kosten des Gutachtens. Für Sie entstehen dann keine Kosten. Ausnahme: Bei Bagatellschäden (bis ca. 750 €) oder bei Mithaftung kann die Kostenübernahme eingeschränkt sein.': 'After a not-at-fault accident (liability claim) the opposing insurer covers the cost of the report, so you pay nothing. Exception: for minor damage (up to approx. €750) or shared liability, cost coverage may be limited.',
+  'Ich sende das Gutachten direkt an die Versicherung und ggf. an Ihren Anwalt — und beantworte Rückfragen zum Gutachten.': 'I send the report directly to the insurer and, if applicable, to your lawyer — and answer any questions about the report.',
+  'Übermittlung': 'Submission',
+  'Direkt an die Versicherung': 'Straight to the insurer',
+  'Direkter Versand': 'Direct submission',
+  'Ich reiche das Gutachten bei der Versicherung ein und beantworte alle Rückfragen zum Gutachten.': 'I submit the report to the insurer and answer all questions about it.',
+  'Übermittlung des Gutachtens': 'Submitting the report',
+  'Ich reiche Ihr Gutachten direkt bei der gegnerischen Versicherung ein und beantworte Rückfragen zum Gutachten — Sie müssen nichts selbst einreichen. Eine Kopie erhalten Sie selbstverständlich auch. Die rechtliche Durchsetzung Ihrer Ansprüche übernimmt auf Wunsch ein Anwalt für Verkehrsrecht.': 'I submit your report directly to the opposing insurer and answer questions about it — you don’t have to submit anything yourself. You will of course receive a copy too. If you wish, a traffic-law attorney will take care of enforcing your claims.'
+});
+
 const i18nNorm = (s) => s.replace(/­/g, '').replace(/‑/g, '-').replace(/ /g, ' ').trim().replace(/\s+/g, ' ');
 function T(s) {
   if (document.documentElement.lang !== 'en') return s;
