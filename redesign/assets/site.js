@@ -183,7 +183,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ---- Hero: Wörter wechseln, Größe bleibt fix (alle Varianten liegen übereinander) ---- */
   const rot = document.querySelector('.rot');
-  if (rot && !REDUCED) {
+  if (rot) {
     const items = [...rot.children]; let i = 0;
     setInterval(() => {
       if (document.hidden) return;

@@ -793,3 +793,20 @@ html[data-theme="dark"] .lnav--home { background: rgba(29,29,31,.72); box-shadow
 .rot > span.is-on { opacity: 1; transform: none; filter: none; }
 .rot > span.is-out { opacity: 0; transform: translateY(-.35em); filter: blur(6px); }
 @media (prefers-reduced-motion: reduce) { .rot > span { transition: none; } }
+
+/* ==========================================================================
+   v8 · Ruhigere, eigenständige Farbwelt (kein Lila-Pink-Verlauf, keine Glows)
+   ========================================================================== */
+:root {
+  --grad: linear-gradient(90deg, #2f8cff 0%, #5ac8fa 100%);
+  --grad-warm: linear-gradient(90deg, #ff9f0a, #ff9f0a);
+}
+.hero::before { background: radial-gradient(closest-side, rgba(47,140,255,.14), transparent 70%); filter: none; }
+.window { box-shadow: 0 0 0 1px rgba(255,255,255,.1), 0 50px 120px -30px rgba(0,0,0,.9); }
+.car .body { fill: rgba(245,245,247,.04); }
+.sumbox { background: rgba(255,255,255,.06); }
+.tile--grad { background: #0071e3; }
+.logo-stage::before { background: radial-gradient(closest-side, rgba(255,255,255,.07), transparent 70%); filter: none; }
+.lnav--home { display: none !important; }
+.eyebrow.c-warm { color: #ff9f0a; background: none; -webkit-background-clip: border-box; background-clip: border-box; }
+.feat > div .ic { color: #5ac8fa !important; }
